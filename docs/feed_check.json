@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T03:32:05.517182+00:00",
+  "checked_at": "2026-12-23T05:56:02.885625+00:00",
   "feeds": [
     {
       "name": "The Hindu",
@@ -7,8 +7,8 @@
       "ok": true,
       "note": "",
       "entries": 60,
-      "age_hours": 0.1,
-      "median_chars": 149,
+      "age_hours": 0.2,
+      "median_chars": 161,
       "dated": 60,
       "verdict": "OK"
     },
@@ -19,7 +19,7 @@
       "note": "",
       "entries": 60,
       "age_hours": 0.1,
-      "median_chars": 166,
+      "median_chars": 151,
       "dated": 60,
       "verdict": "OK"
     },
@@ -41,7 +41,7 @@
       "note": "",
       "entries": 100,
       "age_hours": 0.2,
-      "median_chars": 135,
+      "median_chars": 137,
       "dated": 100,
       "verdict": "OK"
     },
@@ -51,8 +51,8 @@
       "ok": true,
       "note": "",
       "entries": 46,
-      "age_hours": 0.3,
-      "median_chars": 0,
+      "age_hours": 1.1,
+      "median_chars": 349,
       "dated": 46,
       "verdict": "OK"
     },
@@ -62,8 +62,8 @@
       "ok": true,
       "note": "",
       "entries": 20,
-      "age_hours": 1.7,
-      "median_chars": 188,
+      "age_hours": 0.5,
+      "median_chars": 183,
       "dated": 20,
       "verdict": "OK"
     },
@@ -73,8 +73,8 @@
       "ok": true,
       "note": "",
       "entries": 200,
-      "age_hours": 0.1,
-      "median_chars": 165,
+      "age_hours": 0.0,
+      "median_chars": 166,
       "dated": 200,
       "verdict": "OK"
     },
@@ -84,8 +84,8 @@
       "ok": true,
       "note": "",
       "entries": 20,
-      "age_hours": 1.1,
-      "median_chars": 79,
+      "age_hours": 0.6,
+      "median_chars": 82,
       "dated": 20,
       "verdict": "OK"
     },
@@ -94,10 +94,10 @@
       "url": "https://www.freepressjournal.in/stories.rss",
       "ok": true,
       "note": "",
-      "entries": 17,
+      "entries": 55,
       "age_hours": 0.3,
-      "median_chars": 2087,
-      "dated": 17,
+      "median_chars": 2429,
+      "dated": 55,
       "verdict": "OK"
     },
     {
@@ -105,10 +105,10 @@
       "url": "https://www.deccanchronicle.com/feeds.xml",
       "ok": true,
       "note": "",
-      "entries": 589,
+      "entries": 593,
       "age_hours": 0.1,
       "median_chars": 140,
-      "dated": 589,
+      "dated": 593,
       "verdict": "OK"
     },
     {
@@ -117,7 +117,7 @@
       "ok": true,
       "note": "",
       "entries": 50,
-      "age_hours": 0.0,
+      "age_hours": 0.5,
       "median_chars": 2989,
       "dated": 50,
       "verdict": "OK"
@@ -128,8 +128,8 @@
       "ok": true,
       "note": "",
       "entries": 10,
-      "age_hours": 9.6,
-      "median_chars": 2433,
+      "age_hours": 0.0,
+      "median_chars": 3261,
       "dated": 10,
       "verdict": "OK"
     },
@@ -139,8 +139,8 @@
       "ok": true,
       "note": "",
       "entries": 51,
-      "age_hours": 0.7,
-      "median_chars": 326,
+      "age_hours": 0.6,
+      "median_chars": 319,
       "dated": 51,
       "verdict": "OK"
     },
@@ -150,8 +150,8 @@
       "ok": true,
       "note": "",
       "entries": 35,
-      "age_hours": 0.7,
-      "median_chars": 241,
+      "age_hours": 1.2,
+      "median_chars": 238,
       "dated": 35,
       "verdict": "OK"
     },
@@ -160,10 +160,10 @@
       "url": "https://economictimes.indiatimes.com/rssfeedstopstories.cms",
       "ok": true,
       "note": "",
-      "entries": 52,
-      "age_hours": 0.9,
+      "entries": 51,
+      "age_hours": 0.6,
       "median_chars": 0,
-      "dated": 52,
+      "dated": 51,
       "verdict": "OK"
     },
     {
@@ -172,7 +172,7 @@
       "ok": true,
       "note": "",
       "entries": 15,
-      "age_hours": 23371.3,
+      "age_hours": 23373.7,
       "median_chars": 161,
       "dated": 15,
       "verdict": "STALE"
@@ -183,8 +183,8 @@
       "ok": true,
       "note": "",
       "entries": 30,
-      "age_hours": 0.3,
-      "median_chars": 137,
+      "age_hours": 0.8,
+      "median_chars": 135,
       "dated": 30,
       "verdict": "OK"
     },
@@ -194,8 +194,8 @@
       "ok": true,
       "note": "",
       "entries": 25,
-      "age_hours": 1.2,
-      "median_chars": 152,
+      "age_hours": 0.9,
+      "median_chars": 157,
       "dated": 25,
       "verdict": "OK"
     },
@@ -205,7 +205,7 @@
       "ok": true,
       "note": "redirected -> https://feeds.businessinsider.com/custom/all",
       "entries": 20,
-      "age_hours": 2.2,
+      "age_hours": 0.9,
       "median_chars": 4426,
       "dated": 20,
       "verdict": "OK"
@@ -216,7 +216,7 @@
       "ok": true,
       "note": "",
       "entries": 10,
-      "age_hours": 14.4,
+      "age_hours": 0.9,
       "median_chars": 5149,
       "dated": 10,
       "verdict": "OK"
@@ -227,7 +227,7 @@
       "ok": true,
       "note": "",
       "entries": 100,
-      "age_hours": 12.6,
+      "age_hours": 1.1,
       "median_chars": 466,
       "dated": 100,
       "verdict": "OK"
@@ -238,8 +238,8 @@
       "ok": true,
       "note": "",
       "entries": 10,
-      "age_hours": 6.9,
-      "median_chars": 277,
+      "age_hours": 0.3,
+      "median_chars": 274,
       "dated": 10,
       "verdict": "OK"
     },
@@ -249,8 +249,8 @@
       "ok": true,
       "note": "",
       "entries": 24,
-      "age_hours": 1.0,
-      "median_chars": 3260,
+      "age_hours": 0.8,
+      "median_chars": 2982,
       "dated": 24,
       "verdict": "OK"
     },
@@ -260,7 +260,7 @@
       "ok": true,
       "note": "",
       "entries": 10,
-      "age_hours": 13.9,
+      "age_hours": 16.3,
       "median_chars": 11622,
       "dated": 10,
       "verdict": "OK"
@@ -271,7 +271,7 @@
       "ok": true,
       "note": "",
       "entries": 20,
-      "age_hours": 6.3,
+      "age_hours": 8.7,
       "median_chars": 132,
       "dated": 20,
       "verdict": "OK"
@@ -282,7 +282,7 @@
       "ok": true,
       "note": "",
       "entries": 10,
-      "age_hours": 4.6,
+      "age_hours": 7.0,
       "median_chars": 685,
       "dated": 10,
       "verdict": "OK"
@@ -293,7 +293,7 @@
       "ok": true,
       "note": "",
       "entries": 20,
-      "age_hours": 4.2,
+      "age_hours": 6.6,
       "median_chars": 1053,
       "dated": 20,
       "verdict": "OK"
@@ -304,7 +304,7 @@
       "ok": true,
       "note": "",
       "entries": 50,
-      "age_hours": 9.5,
+      "age_hours": 11.9,
       "median_chars": 137,
       "dated": 50,
       "verdict": "OK"
@@ -315,7 +315,7 @@
       "ok": true,
       "note": "",
       "entries": 20,
-      "age_hours": 1.8,
+      "age_hours": 4.2,
       "median_chars": 141,
       "dated": 20,
       "verdict": "OK"
@@ -326,8 +326,8 @@
       "ok": true,
       "note": "redirected -> https://www.cricinfo.com/rss/content/story/feeds/0.xml",
       "entries": 100,
-      "age_hours": 4.1,
-      "median_chars": 102,
+      "age_hours": 0.2,
+      "median_chars": 103,
       "dated": 100,
       "verdict": "OK"
     },
@@ -336,10 +336,10 @@
       "url": "https://sportstar.thehindu.com/feeder/default.rss",
       "ok": true,
       "note": "",
-      "entries": 56,
+      "entries": 54,
       "age_hours": 0.2,
-      "median_chars": 167,
-      "dated": 56,
+      "median_chars": 169,
+      "dated": 54,
       "verdict": "OK"
     },
     {
@@ -359,7 +359,7 @@
       "ok": true,
       "note": "",
       "entries": 61,
-      "age_hours": 3.3,
+      "age_hours": 5.7,
       "median_chars": 131,
       "dated": 61,
       "verdict": "OK"
@@ -370,7 +370,7 @@
       "ok": true,
       "note": "",
       "entries": 20,
-      "age_hours": 3.5,
+      "age_hours": 5.9,
       "median_chars": 106,
       "dated": 20,
       "verdict": "OK"
@@ -381,8 +381,8 @@
       "ok": true,
       "note": "",
       "entries": 10,
-      "age_hours": 11.0,
-      "median_chars": 2617,
+      "age_hours": 0.0,
+      "median_chars": 1823,
       "dated": 10,
       "verdict": "OK"
     },
@@ -392,8 +392,8 @@
       "ok": true,
       "note": "",
       "entries": 50,
-      "age_hours": 8.7,
-      "median_chars": 2478,
+      "age_hours": 0.7,
+      "median_chars": 2488,
       "dated": 50,
       "verdict": "OK"
     },
@@ -403,7 +403,7 @@
       "ok": true,
       "note": "",
       "entries": 10,
-      "age_hours": 0.5,
+      "age_hours": 1.9,
       "median_chars": 329,
       "dated": 10,
       "verdict": "OK"
@@ -414,8 +414,8 @@
       "ok": true,
       "note": "",
       "entries": 10,
-      "age_hours": 0.4,
-      "median_chars": 152,
+      "age_hours": 0.7,
+      "median_chars": 121,
       "dated": 10,
       "verdict": "OK"
     },
@@ -425,7 +425,7 @@
       "ok": true,
       "note": "",
       "entries": 12,
-      "age_hours": 0.1,
+      "age_hours": 0.6,
       "median_chars": 344,
       "dated": 12,
       "verdict": "OK"
@@ -436,8 +436,8 @@
       "ok": true,
       "note": "",
       "entries": 10,
-      "age_hours": 0.7,
-      "median_chars": 121,
+      "age_hours": 2.0,
+      "median_chars": 118,
       "dated": 10,
       "verdict": "OK"
     },
@@ -447,7 +447,7 @@
       "ok": true,
       "note": "",
       "entries": 60,
-      "age_hours": 11.7,
+      "age_hours": 14.1,
       "median_chars": 179,
       "dated": 60,
       "verdict": "OK"
@@ -458,7 +458,7 @@
       "ok": true,
       "note": "",
       "entries": 10,
-      "age_hours": 4.2,
+      "age_hours": 6.6,
       "median_chars": 201,
       "dated": 10,
       "verdict": "OK"
@@ -469,7 +469,7 @@
       "ok": true,
       "note": "",
       "entries": 20,
-      "age_hours": 9.9,
+      "age_hours": 12.3,
       "median_chars": 865,
       "dated": 20,
       "verdict": "OK"
@@ -478,7 +478,7 @@
       "name": "WHO News",
       "url": "https://www.who.int/rss-feeds/news-english.xml",
       "ok": false,
-      "note": "HTTP 500",
+      "note": "0 entries (not a feed? moved?)",
       "entries": 0,
       "age_hours": null,
       "median_chars": 0,
@@ -502,7 +502,7 @@
       "ok": true,
       "note": "",
       "entries": 10,
-      "age_hours": 16.5,
+      "age_hours": 18.9,
       "median_chars": 3270,
       "dated": 10,
       "verdict": "OK"
@@ -513,8 +513,8 @@
       "ok": true,
       "note": "",
       "entries": 10,
-      "age_hours": 0.1,
-      "median_chars": 5441,
+      "age_hours": 1.0,
+      "median_chars": 5974,
       "dated": 10,
       "verdict": "OK"
     },
@@ -524,7 +524,7 @@
       "ok": true,
       "note": "",
       "entries": 20,
-      "age_hours": 3.4,
+      "age_hours": 5.8,
       "median_chars": 113,
       "dated": 20,
       "verdict": "OK"
@@ -534,10 +534,10 @@
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "ok": true,
       "note": "",
-      "entries": 30,
-      "age_hours": 2.4,
-      "median_chars": 118,
-      "dated": 30,
+      "entries": 35,
+      "age_hours": 2.0,
+      "median_chars": 119,
+      "dated": 35,
       "verdict": "OK"
     },
     {
@@ -546,7 +546,7 @@
       "ok": true,
       "note": "",
       "entries": 17,
-      "age_hours": 1.5,
+      "age_hours": 3.9,
       "median_chars": 113,
       "dated": 17,
       "verdict": "OK"
@@ -557,8 +557,8 @@
       "ok": true,
       "note": "",
       "entries": 25,
-      "age_hours": 1.7,
-      "median_chars": 106,
+      "age_hours": 0.4,
+      "median_chars": 108,
       "dated": 25,
       "verdict": "OK"
     },
@@ -568,7 +568,7 @@
       "ok": true,
       "note": "",
       "entries": 132,
-      "age_hours": 5.1,
+      "age_hours": 1.8,
       "median_chars": 196,
       "dated": 132,
       "verdict": "OK"
@@ -579,7 +579,7 @@
       "ok": true,
       "note": "",
       "entries": 10,
-      "age_hours": 9.6,
+      "age_hours": 12.0,
       "median_chars": 208,
       "dated": 10,
       "verdict": "OK"
@@ -590,7 +590,7 @@
       "ok": true,
       "note": "",
       "entries": 10,
-      "age_hours": 12.8,
+      "age_hours": 15.2,
       "median_chars": 201,
       "dated": 10,
       "verdict": "OK"
@@ -602,7 +602,7 @@
       "note": "",
       "entries": 45,
       "age_hours": 0.7,
-      "median_chars": 600,
+      "median_chars": 597,
       "dated": 45,
       "verdict": "OK"
     },
@@ -612,7 +612,7 @@
       "ok": true,
       "note": "",
       "entries": 20,
-      "age_hours": 44.4,
+      "age_hours": 46.8,
       "median_chars": 590,
       "dated": 20,
       "verdict": "OK"
@@ -623,8 +623,8 @@
       "ok": true,
       "note": "",
       "entries": 56,
-      "age_hours": 1.0,
-      "median_chars": 166,
+      "age_hours": 0.9,
+      "median_chars": 165,
       "dated": 56,
       "verdict": "OK"
     },
@@ -633,10 +633,10 @@
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
       "ok": true,
       "note": "",
-      "entries": 25,
-      "age_hours": 0.1,
-      "median_chars": 152,
-      "dated": 25,
+      "entries": 24,
+      "age_hours": 0.6,
+      "median_chars": 160,
+      "dated": 24,
       "verdict": "OK"
     },
     {
@@ -645,7 +645,7 @@
       "ok": true,
       "note": "",
       "entries": 14,
-      "age_hours": 2.7,
+      "age_hours": 5.1,
       "median_chars": 156,
       "dated": 14,
       "verdict": "OK"
@@ -655,10 +655,10 @@
       "url": "https://feeds.washingtonpost.com/rss/national",
       "ok": true,
       "note": "",
-      "entries": 21,
-      "age_hours": 0.8,
-      "median_chars": 135,
-      "dated": 21,
+      "entries": 20,
+      "age_hours": 1.7,
+      "median_chars": 126,
+      "dated": 20,
       "verdict": "OK"
     },
     {
@@ -667,7 +667,7 @@
       "ok": true,
       "note": "",
       "entries": 24,
-      "age_hours": 1.1,
+      "age_hours": 3.5,
       "median_chars": 308,
       "dated": 24,
       "verdict": "OK"
@@ -678,7 +678,7 @@
       "ok": true,
       "note": "",
       "entries": 10,
-      "age_hours": 11.0,
+      "age_hours": 13.4,
       "median_chars": 157,
       "dated": 10,
       "verdict": "OK"
@@ -689,7 +689,7 @@
       "ok": true,
       "note": "redirected -> https://abcnews.com/abcnews/internationalheadlines",
       "entries": 25,
-      "age_hours": 4.2,
+      "age_hours": 6.6,
       "median_chars": 125,
       "dated": 25,
       "verdict": "OK"
@@ -700,7 +700,7 @@
       "ok": true,
       "note": "browser UA needed; redirected -> https://www.cbc.ca/webfeed/rss/rss-topstories",
       "entries": 20,
-      "age_hours": 1.4,
+      "age_hours": 3.8,
       "median_chars": 197,
       "dated": 20,
       "verdict": "OK"
@@ -712,7 +712,7 @@
       "note": "",
       "entries": 20,
       "age_hours": 0.4,
-      "median_chars": 137,
+      "median_chars": 126,
       "dated": 20,
       "verdict": "OK"
     },
@@ -722,7 +722,7 @@
       "ok": true,
       "note": "",
       "entries": 50,
-      "age_hours": 0.2,
+      "age_hours": 0.5,
       "median_chars": 499,
       "dated": 50,
       "verdict": "OK"
@@ -733,7 +733,7 @@
       "ok": true,
       "note": "",
       "entries": 76,
-      "age_hours": 0.7,
+      "age_hours": 0.4,
       "median_chars": 124,
       "dated": 76,
       "verdict": "OK"
@@ -744,8 +744,8 @@
       "ok": true,
       "note": "",
       "entries": 50,
-      "age_hours": 4.2,
-      "median_chars": 175,
+      "age_hours": 0.1,
+      "median_chars": 179,
       "dated": 50,
       "verdict": "OK"
     },
@@ -756,7 +756,7 @@
       "note": "",
       "entries": 30,
       "age_hours": 0.3,
-      "median_chars": 131,
+      "median_chars": 133,
       "dated": 30,
       "verdict": "OK"
     },
@@ -766,8 +766,8 @@
       "ok": true,
       "note": "",
       "entries": 50,
-      "age_hours": 0.2,
-      "median_chars": 90,
+      "age_hours": 0.5,
+      "median_chars": 86,
       "dated": 50,
       "verdict": "OK"
     },
@@ -777,7 +777,7 @@
       "ok": true,
       "note": "",
       "entries": 10,
-      "age_hours": 3.5,
+      "age_hours": 5.9,
       "median_chars": 5851,
       "dated": 10,
       "verdict": "OK"
@@ -788,8 +788,8 @@
       "ok": true,
       "note": "",
       "entries": 25,
-      "age_hours": 0.4,
-      "median_chars": 9337,
+      "age_hours": 2.8,
+      "median_chars": 9410,
       "dated": 25,
       "verdict": "OK"
     },
@@ -799,7 +799,7 @@
       "ok": true,
       "note": "",
       "entries": 100,
-      "age_hours": 2.6,
+      "age_hours": 0.2,
       "median_chars": 3629,
       "dated": 100,
       "verdict": "OK"
@@ -810,8 +810,8 @@
       "ok": true,
       "note": "redirected -> https://thehill.com/feed/?feed=partnerfeed-news-feed&format=rss",
       "entries": 100,
-      "age_hours": 0.2,
-      "median_chars": 348,
+      "age_hours": 1.7,
+      "median_chars": 349,
       "dated": 100,
       "verdict": "OK"
     },
@@ -821,8 +821,8 @@
       "ok": true,
       "note": "",
       "entries": 32,
-      "age_hours": 11.5,
-      "median_chars": 255,
+      "age_hours": 0.3,
+      "median_chars": 238,
       "dated": 32,
       "verdict": "OK"
     },
@@ -832,7 +832,7 @@
       "ok": true,
       "note": "",
       "entries": 31,
-      "age_hours": 9.4,
+      "age_hours": 11.8,
       "median_chars": 113,
       "dated": 31,
       "verdict": "OK"
@@ -844,7 +844,7 @@
       "note": "",
       "entries": 25,
       "age_hours": 0.3,
-      "median_chars": 140,
+      "median_chars": 152,
       "dated": 25,
       "verdict": "OK"
     },
@@ -854,7 +854,7 @@
       "ok": true,
       "note": "",
       "entries": 20,
-      "age_hours": 4.8,
+      "age_hours": 7.2,
       "median_chars": 953,
       "dated": 20,
       "verdict": "OK"
